@@ -120,6 +120,9 @@ Citronnier avec bouture comme pour citron menton
 
 Question de l'électricité et eau.
 
+Pente partout autour de la maison (terasse compris)
+
+
 Éviter d'avoir de la terre sur les chemin/zone car on en a sur les pieds et ça sali l'intérieur (tout le temps obligé de nettoyer)
 
 Un ponton semble propice pour agrandir la terrasse. Idéalement un troue pour qu'un arbres puisse s'y loger : défaut des branches. 
