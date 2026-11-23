@@ -162,7 +162,7 @@ Suivi de la lumière via Photo et : https://shademap.app/@48.74663,7.35625,17.46
 
 Dans les combles, fibres de bois sont le top pour l'inertie notamment.
  
- - [ ] Atelier chaux 
+ - [x] Atelier chaux 
 
  - [ ] Devis mur doublage béton cellulaire + enduit chaux
 
@@ -382,9 +382,13 @@ Marbre et bois très beau pour ilo cuisine.
 
 une partie étagère du côté ilo de cuisine est une bonne idée 
 
+Prise extérieur pour brancher ce qui fait de la vapeur dehors serait vraiment bien (Rice cookeur, curseur vapeur)
+
 Haute avec plaque intégré est très beau mais pose une question de maintenance ou entretien 
 
 Intégrer le robot nettoyeur à la réflexion 
+
+De nombreuses images pinterest 
 
 
 ------------------------------------------------------------------------------------
