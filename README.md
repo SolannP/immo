@@ -199,6 +199,50 @@ Car "l’humidité permanente et les remontées capillaires peuvent altérer ses
 
 ### Chanvre/Chaux
 
+La bonne chaux pour le bon support :
+
+ - Chaux aérienne
+  - Extérieur (en facade)
+    - 3ème couche de finition
+    - Laits de chaux
+  - Intérieur (milieu sec)
+    - Enduit traditionnels en 3 couche
+    - enduit à pierre vues
+    - rejointement
+    - Laits de chaux
+ - Chaux hydrolique
+   - Extérieur (façade et construction)
+    - enduits traditionnels en 3 couches
+    - enduit à pierre vue
+    - rejointement
+    - maçonnerie lourde *hourdage et fondations)
+  - Intérieur (en milieu humide)
+    - enduits traditionnels
+    - pierre à vue
+    - rejointement
+
+#### Chaux hydrolique (NHL)
+
+La différence est dans la pureté des roche utilisé : des roche calcaire qui contient plus de 5% d'éléments hydrolique (argile, Fer, silice).
+
+Ne pas confondre avec HL (Chaux hydrolique artificielle) ou NHL_-Z (avec du ciment)
+
+Préconisé à l'extérieur pour les travaux de façade et maçonnerie, dans les milieux humide à l'intérieur (Cave, mur enterré) et pour les sols (Chape et dalle).
+
+Plus elle est hydrolique plus elle est dure.
+
+ - NHL2 : 
+    - peut hydrolique (5 à 8h séchage surface)
+    - essentiellement sur des enduit extérieur sur support à terre (adobe,pisé,bauge)
+ - NHL3,5 : 
+    - assez hydrolique
+    - presque tout les supports
+    - existe Chaux blanche permetant réaliser rejointent coloré
+ - NHL5 : 
+   - très hydrolique (3h de séchage surface)
+   - specifique sols: résistance de 50 au cm² ce qui est idéal pour les dalles et chapes bati ancien 
+
+
 #### Application en banchage (6 à 10cm)
 
 Pour doublage mur froids. Je ne vais pas insister ici.
@@ -244,6 +288,8 @@ Volume valable pour tout type de chaux :
 > Note 2: Plus le sable est gros, plus la couche réalisée peit être épaisse. On parle de sable à maçonner (0/6 ou 0/4)
 plus le sable est fin, plus elle sera fine. On parle de sable a enduire
 
+> Note 3: Faire des essais car il peut y avoir de nombreuses variations
+
 #### Outils 
 
  - [ ] Les sables
@@ -283,25 +329,29 @@ Granulat
     - puis le chanvre et ensuite l'eau restante. 
     - Dans tous les cas, la consistance de l'enduit doit être bien humide, le produit, presque coulant, doit être à la fois compact et léger.
 
+
+
 ### Applications : Enduit traditionnel 3 couches 
 
 Precaunisation/règle maçonnerie classique "maigre sur gras"
 
 L'enduit traditionnels (chaux et sable) est fait en 3 couches de compositions et mise en œuvre différentes :
 
+```
 | |   | |               | |   | |
 |1| 2 |3| mur intérieur |3| 2 |1|
 | |   | |               | |   | |
+```
 
-1:enduit de finition maigre 0/2
-2:corps d'enduit semi gras 0/4
-3:Gobetis gras 0/4, mieux encore 0/6
+1:enduit de finition maigre 0/2.  
+2:corps d'enduit semi gras 0/4.  
+3:Gobetis gras 0/4, mieux encore 0/6.  
 
 
  1) le gobetis (composition la plus proche possible du mortier de blocage). + (1,5) Degrossi
     - Relativement fine (0.8cm) Sable grossier à granulométrie 0/4 ou mieux 0/6. Surdosé en liant (chaux) pour une adhérence parfaite du support.
 
- 1,5) Le dégrossi 
+ 1)Optionnel : Le dégrossi 
     - Parfois, une première couche très grossière du corps d'enduit (nommé dégrossi ou reformis) est utilisée pour combler les troue entre les pierres, qui s'intercale entre le gobetis et le corps d'enduit.
     - Possible de bien le grossir avec des produits isolant (liège en vrac, billes d'argile, fibre de chanvre/paille/lin)
 
