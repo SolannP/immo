@@ -195,7 +195,10 @@ Car "l’humidité permanente et les remontées capillaires peuvent altérer ses
 
 ## Murs 
 
+On evite la laine de rochet et de verre pour l'isolationqui perd 60% de ses capacités au bout de 7 ans.  
 
+On fait d'avantage confianceau chanvre, la laine de mouton, paneau de fibre de boix comme Pavatex et la ouate de cellulose qui ne sont pas (trop) altéré par l'humidité. 
+Mortier de chaux :
 
 ### Chanvre/Chaux
 
@@ -242,6 +245,31 @@ Plus elle est hydrolique plus elle est dure.
    - très hydrolique (3h de séchage surface)
    - specifique sols: résistance de 50 au cm² ce qui est idéal pour les dalles et chapes bati ancien 
 
+#### Chaux aérienne (CL90)
+
+Denomination divers : 
+ - fleur de chaux, 
+ - CEAB 
+
+La chaux pas excellence pour des enduits comme pour la peinture. 
+
+Adapté au milieu sec elle craint le milieu humide.
+
+Il est conseiller de préparer les mortiers 24h à l'avance.
+
+Son séchage est de 1cm par ans
+
+#### Application en mortier de chaux  (rejointement)
+
+Bon liant pour les briques et pierres intérieur (comme le mur de la cave ou mur nord) 
+Proportions en volume : (1-3-1)
+ - 1 chaux, 
+ - 3 sable 
+ - 1 eau 
+
+
+
+D'abord chaux et sable, ajouter de l'eau progressive en remuant.
 
 #### Application en banchage (6 à 10cm)
 
@@ -268,6 +296,26 @@ Recette 3 :
  - 5 vol.de chènevotte 
  - 2 vol.de CL 90 
  - 2 vol. deau
+Mortier comme enduit :
+
+Recette A(mortier en enduit): 
+ - 1 vol. eau
+ - 2 vol. chaux
+ - 3 vol. sables (fin, 1mm diamètre)
+
+Recette B(Enduit finition): 
+ - Pour 1 m² de mur et environ 3,5 cm d'épaisseur, soit 35L d'enduit chaux- sable :
+   - 52,5 kg de sable alluvionnaire en granulométrie 0/2 ou 0/4 suivant l'esthétique désirée (2€ TTC?)
+   - 12L de chaux hydroulique NHL 3,5 soit un total de (5€ TTC?)
+
+
+Recette C(Enduit finition): 
+ - Verser un sac de chaux hydraulique NHL3,5 de 35 kg
+ - 12 seaux (de 10 L) de sable dans la bétonnière
+ - Ajouter 20 L d'eau
+ - Eau: Ajuster si besoin pour obtenir une consistance de pâte épaisse. 
+ - Verser l'enduit dans une brouette, puis le disposer dans une gamate pour pouvoir l'appliquer sur le mur.
+
 
 Pour 1m³ d'enduit :
  - Sable 0/6 : 0.2 m³ = 320 Kg
@@ -288,7 +336,11 @@ Volume valable pour tout type de chaux :
 > Note 2: Plus le sable est gros, plus la couche réalisée peit être épaisse. On parle de sable à maçonner (0/6 ou 0/4)
 plus le sable est fin, plus elle sera fine. On parle de sable a enduire
 
-> Note 3: Faire des essais car il peut y avoir de nombreuses variations
+> Note 3: Faire des essais car il peut y avoir de nombreuses variationsLes bons dosages.
+
+> Note 4: Il est très difficile d'introduire les dosages d'eau dans les formulations qui vont définir les différents mortiers. Le taux hygrométrique du sable, sa granulométrie et l'hygrométrie ambiante en modifient les quantites. 
+
+> Note 5: La chaux, très sensible à l'eau, modifie sa texture dans les 20 min qui suivent son brassage (NHL??) : on dit qu'elle gonfle, et la consistance du mortier en est affectée. Il est donc conseillé de laisser le mortier reposer avant son emploi afin de permettre cette réaction.
 
 #### Outils 
 
@@ -315,6 +367,19 @@ plus le sable est fin, plus elle sera fine. On parle de sable a enduire
 Granulat
  - [ ] Pour le sable,par exemple 0/6 représente le calibre des grains MIN/MAX :
 
+ - [ ] Marteau-piqueur, Marteau de purge
+ - [ ] Tuyau d'eau
+ - [ ] Bétonnière
+ - [ ] Gamate (pour mettre le mortier)
+ - [ ] Brouette
+ - [ ] Seau de maçon de 10L
+ - [ ] Pelle
+ - [ ] Truelle
+ - [ ] Taloche
+ - [ ] Brosse coco ou souffleur
+ - [ ] Brosse violon
+ - [ ] Brosse nylon
+
 ### Préparatifs (chaux aérienne) :
 
 - L'idéal est de préparer l'enduit au minimum 12 h avant la mise en œuvre pour permettre au chanvre d'absorber toute l'eau, dont il est friand.
@@ -328,8 +393,6 @@ Granulat
     - puis la chaux puis le sable (s'il y en a dans la formule)
     - puis le chanvre et ensuite l'eau restante. 
     - Dans tous les cas, la consistance de l'enduit doit être bien humide, le produit, presque coulant, doit être à la fois compact et léger.
-
-
 
 ### Applications : Enduit traditionnel 3 couches 
 
@@ -363,6 +426,21 @@ L'enduit traditionnels (chaux et sable) est fait en 3 couches de compositions et
 
 
 Ce corps d'enduit fibreux, applicable en fortes épaisseurs dans la mesure ou le chanvre joue le rôle d'une armature, se met en œuvre comme un corps d'enduit clasique, déposé a la truelle puis taloché (l'enduit 3 couches) sur une épaisseur d'environ 5 cm.
+
+#### (0) Rejointer un mur
+
+Déjointoyer sur une profondeur de 5cm.
+
+Une fois les joints descellés, dépoussiérer avec souffleur ou une brosse
+
+Avec un tuyau en mode brumisateur, humidifié la zone (une trace d'eau doit se former et y rester). 
+
+Répéter l'opération à chaque zone.
+
+Appliquer l'enduit
+Une fois l'enduit presque sec (entre 6h et 24h), gratter l'enduit avec une truelle à 90° pour être à ras des pierres.
+
+Finition avec des brosses (violon sur des pierres pour les faire ressortir, nylon pour faire tomber les derniers grains)
 
 #### (1) Préparation du Gobetis
 
