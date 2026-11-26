@@ -195,7 +195,214 @@ Car "l’humidité permanente et les remontées capillaires peuvent altérer ses
 
 ## Murs 
 
-Les murs en liege expansé et recouvert de chaux semble idéal.. même si je préférerais du plâtre.
+
+
+### Chanvre/Chaux
+
+#### Application en banchage (6 à 10cm)
+
+Pour doublage mur froids. Je ne vais pas insister ici.
+
+#### Application enduit (5 à 6cm)
+
+#### Formulations 
+
+Recette 1 : 
+ - 1 vol.de sable de ponce en 0/2 
+ - 4 vol.de chenevotte 
+ - 4 vol.de CL 90 
+ - 1vol.de NHL 2 
+ - 3 vol. d'eau
+
+Recette 2 : 
+ - 1 vol.de sable de ponce en 0/2 
+ - 4 vol.de chenevotte 
+ - 5 vol.de CL 90 
+ - 3 vol. d'eau
+
+Recette 3 : 
+ - 5 vol.de chènevotte 
+ - 2 vol.de CL 90 
+ - 2 vol. deau
+
+Pour 1m³ d'enduit :
+ - Sable 0/6 : 0.2 m³ = 320 Kg
+ - Sable 0/4 : 0.5 m³ = 800 Kg
+ - Sable 0/2 : 0.3 m³ = 480 Kg
+ - Chaux : 1.0 m³ = 350 Kg
+
+Volume valable pour tout type de chaux :
+- Gobetis : 
+  - 5 seaux de sable (0/6 ou 0/4) pour 5 seaux de chaux
+- Corps d'enduit : 
+  - 5 seaux de sable (0/4) pour 2,5 seaux de chaux
+- Enduit de finition : 
+  - 5 seaux de sable (0/0 ou 0/2) pour 2 seaux de chaux
+
+> Note 1: Les sacs de 35kg de chaux hydraulique ou de 20kg de chaux aérienne remplissent tout deux 5 seaux de maçon 10 à 11 l (question de densité)
+
+> Note 2: Plus le sable est gros, plus la couche réalisée peit être épaisse. On parle de sable à maçonner (0/6 ou 0/4)
+plus le sable est fin, plus elle sera fine. On parle de sable a enduire
+
+#### Outils 
+
+ - [ ] Les sables
+ - [ ] Les chaux
+ - [ ] Bétonnière (1 ou plus)
+ - [ ] Auges
+ - [ ] Truelle (20 et 18)
+ - [ ] Latte de guidage
+ - [ ] règle de maçon (1,5m et 2m)
+ - [ ] Gant et lunettes
+ - [ ] Pulvérisation de jardin/ tuyau d'arrosage
+ - [ ] Dizaine de seaux de maçon
+ - [ ] Brouette (1 ou plus)
+ - [ ] Taloche plastique
+ - [ ] Taloche bois
+ - [ ] Lisseuse et lianes japonaise
+
+ - [ ] Lunette
+ - [ ] Masque
+ - [ ] Gant (mi plastique mi coton ou plastifié)
+ - [ ] Crème anti brûlure et réparatrice pour main et visage
+ - [ ] eau abondante pour rinçage sans froter puis collyre
+Granulat
+ - [ ] Pour le sable,par exemple 0/6 représente le calibre des grains MIN/MAX :
+
+### Préparatifs (chaux aérienne) :
+
+- L'idéal est de préparer l'enduit au minimum 12 h avant la mise en œuvre pour permettre au chanvre d'absorber toute l'eau, dont il est friand.
+
+ - On obtient ainsi une matiêère plus facile à appliquer, plus onctueuse et collante, ou la chaux a pu prendre sa place.
+
+ - Comme nous avons affaire à de la chaux aérienne, le stockage se fait, comme d'habitude, dans des récipients en plastique, fermés hermétiquement avec des couvercles, une fois le mortier recouvert d'une fine couche d'eau.
+
+ - Les méthodologies d'introduction dans la bétonnière sont très diverses mais une règle générale semble ressortir: 
+    - on verse la moitié de l'eau 
+    - puis la chaux puis le sable (s'il y en a dans la formule)
+    - puis le chanvre et ensuite l'eau restante. 
+    - Dans tous les cas, la consistance de l'enduit doit être bien humide, le produit, presque coulant, doit être à la fois compact et léger.
+
+### Applications : Enduit traditionnel 3 couches 
+
+Precaunisation/règle maçonnerie classique "maigre sur gras"
+
+L'enduit traditionnels (chaux et sable) est fait en 3 couches de compositions et mise en œuvre différentes :
+
+| |   | |               | |   | |
+|1| 2 |3| mur intérieur |3| 2 |1|
+| |   | |               | |   | |
+
+1:enduit de finition maigre 0/2
+2:corps d'enduit semi gras 0/4
+3:Gobetis gras 0/4, mieux encore 0/6
+
+
+ 1) le gobetis (composition la plus proche possible du mortier de blocage). + (1,5) Degrossi
+    - Relativement fine (0.8cm) Sable grossier à granulométrie 0/4 ou mieux 0/6. Surdosé en liant (chaux) pour une adhérence parfaite du support.
+
+ 1,5) Le dégrossi 
+    - Parfois, une première couche très grossière du corps d'enduit (nommé dégrossi ou reformis) est utilisée pour combler les troue entre les pierres, qui s'intercale entre le gobetis et le corps d'enduit.
+    - Possible de bien le grossir avec des produits isolant (liège en vrac, billes d'argile, fibre de chanvre/paille/lin)
+
+ 2) le corps d'enduit (moins dosé mais plus épaisseur car là s'opère la circulation de l'humidité).
+    - Épaisseur 1,5cm ou 2cm, c'est l'essentiel de l'enduit, représente la carapace de l'enduit. Sable gros (0/4) Moins dosé en liant que le gobetis
+
+ 3) la couche de finition, plus fine
+    - enduit de finition, Maximum 0.7cm. Sable fin (0/2 ou 0/0)
+
+
+Ce corps d'enduit fibreux, applicable en fortes épaisseurs dans la mesure ou le chanvre joue le rôle d'une armature, se met en œuvre comme un corps d'enduit clasique, déposé a la truelle puis taloché (l'enduit 3 couches) sur une épaisseur d'environ 5 cm.
+
+#### (1) Préparation du Gobetis
+
+Retirer tout ce qui tombe, pas besoin de décaper et creuser entre les pierres. Possible de prévoir les gaines électrique (à placer entre les pierres quitte à tailler si nécessaire)
+
+Arroser copieusement le murs plusieurs jours à l'avance pour le pissé et la brique (la veille pour la pierre) puis 1h avant les travaux
+
+1 volume de sable 0/6 ou 0/4 pour 1 volume de chaux.
+
+Il faut attendre 20mn le temps que la chaux "gonfle" car la texture en est modifiée. 
+
+Rajouter de l'eau si besoin car il faut une texture de yaourt brassé.
+
+La méthode la plus fréquente consiste à le projeter contre le mur pour obtenir un recouvrement uniforme et accrocheur qui recouvre les pierres et remplissent les joints au maximum.
+
+Laisser 24h pour la chaux NHL, 72h pour la CL90.
+
+#### (1,5) Dégrossit
+
+En cas de grosse disparité un dégrossi sera nécessaire pour éviter les surépaisseur : on la place et on laisse tirer au moins 48h avant d'appliquer le corps d'enduit. 
+Un trop grosse couche d'un coup pourrait provoquer décollement et fissure.
+
+Même dossage que le gobetis
+
+#### (2) Corps d'enduit
+
+ - 5 volume de sable
+ - 2.5 chaux.
+ - Eau :Ajouter pour obtenir un mortier souple et moelleux que l'on compare à la chantilly
+
+Ici on utilise la Taloche en plastique : le plastique fait succion et provoque une remonté d'eau à la surface qui présente alors une surface rugueuse apte à recevoir la finition. On dit qu'elle ouvre les enduits
+
+Deux dressage possible
+
+ - Avec les lattes de guidage distance de 1m
+    - On fixe grâce à des plots/paté du même mortier les lattes sur le murs
+    - On verifie bien les niveaux
+    - On place le mortier à la truelle sur une haute de 50cm
+    - On tasse et lisse avec règle de maçon en partant du bas, vers le haut
+    - On taloche en fessant des 8 sans trop appuyer
+    - Plusieurs heures après le murs fini, retirer les lattes et remplir les rails laissé par les latte + Taloche pour uniformiser
+
+ - Dressage à la truelle
+
+    - envoyer quelques plots de mortier sur 1/2 m²
+    - écraser à la truelle de façon à lisser à plat
+    - talocher pour uniformiser
+    - on continue sur tout le murs
+    - séchage une nuit (NHL) ou 72h (CL90)
+
+Temps de séchage au plus court pour ne pas compromettre le travail :
+ - 1 semaine entre chaque couche d'enduit (NHL) 
+ - ou plusieurs semaine (CL90)
+
+ - Réhumidifier le murs entre chaque couche
+ - Plus de temps est idéal
+
+#### (3) L'enduit de finition
+
+- 5 volume de sable (0/2 ou 0/0) pour 2 volumes de chaux.
+- Eau: Consistance souple d'une crème semis épaisse
+
+Ici on utilise la *Taloche en bois* : elle renvoie l'eau à l'intérieur de l'enduit favorisants la carbonisation de surface plus rapide et un séchage à cœur plus efficace
+
+On l'applique de bas en haut (si on fait l'inverse le haut sèche trop vite car l'eau descend alors on fait l'inverse).
+
+On charge la lisseuse ou la truelle puis on applique en remontant.
+
+On fait 1m² avant de talocher.
+
+On recommence.
+
+Les angles des enduit ne sont pas aigus car la chaux met du temps à sécher ce qui fait que les angles droits resterai fragile : on les arrondi (en plus meilleur diffusion de la lumière
+
+#### (3,5) Finition de la finition
+ 
+ - Enduit graté
+ - Enduit fére
+ - Enduit taloché
+ - la cible : *Finition Taloche éponges* qui fait Fait un aspect velouté
+
+pour la finition à la taloche éponge : éponge doit toujours êtres un peu humide et nettoyer régulièrement avec un seau, se passe comme une Taloche normal, en faisant des 8. 
+
+Pour les pigments, on ne peut pas dépasser les 3 à 5% du poids de chaux au risque d'être sujet au faïencage.
+
+#### Le faïencage ~ fissure : 
+
+    - Si inférieure à 2mm d'épaisseur il suffit, dans les 12h qui suivent, d'humidifier la zone et écraser à la truelle ou langue de chat
+    - Si c'est plus de 2mm, ce n'est pas du faïencage (superficiel) mais l'adhérence de l'enduit est remis en cause
+
 
 ## Plafond 
 
