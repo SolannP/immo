@@ -154,7 +154,8 @@ Suivi de la lumière via Photo et : https://shademap.app/@48.74663,7.35625,17.46
 - en mi juillet, il fait lourd à l'extérieur dans l'après-midi. On peut s'y mettre mais on serait mieux à l'intérieur en bas. Le matin on irait bien dans le jardin mais c'est la galère de mettre la table de haut jusqu'au jardin. Le soir, c'est variable : soit dedans soit dans le jardin. Le soir, on aimerait êtres un peu plus dans le jardin poir chiller.
 - Début Août on a chaud, à l'étage il fait quand même chaud et étouffant (28° mais sensation plus haute). Rdc il fait bon si on a aéré : en cas de pique dedec chaleuron est mieux en bas. Le midi et après midi jamais dehors.
  - Mi Septembre : il commence à faire frais le soir (on ferme les fenêtres). On est souvent dehors. Énormément de moustique dans le jardin à 18h. On s'assoit souvent dans le petit carré devant la maison
-
+ - octobre à début novembre : les journées de soleil ça semble vraiment top, on serait dedans 
+ - début décembre : des qu'on passe sous les 10° c'est vraiment difficile d'imaginer aller à l'extérieur 
 
 ------------------------------------------------------------------------------------
 
@@ -170,7 +171,7 @@ Dans les combles, fibres de bois sont le top pour l'inertie notamment.
 
  - [ ] Devis mur doublage 
 
- - [ ] Devis mur chaux chanvre enduit + enduit chaux (6cm et :5 vol chevenote, 2 vol CL90, 2 eau OU 1 sable 0/2, 4 vol chevenotte 5 vol CL90, 3 vol eau)
+ - [x] Devis mur chaux chanvre enduit + enduit chaux (6cm et :5 vol chevenote, 2 vol CL90, 2 eau OU 1 sable 0/2, 4 vol chevenotte 5 vol CL90, 3 vol eau)
 
  - [ ] Devis sol parquet => exclu
 
@@ -230,7 +231,7 @@ La différence est dans la pureté des roche utilisé : des roche calcaire qui c
 
 Ne pas confondre avec HL (Chaux hydrolique artificielle) ou NHL_-Z (avec du ciment)
 
-Préconisé à l'extérieur pour les travaux de façade et maçonnerie, dans les milieux humide à l'intérieur (Cave, mur enterré) et pour les sols (Chape et dalle).
+Chaux préconisé à l'extérieur pour les travaux de façade et maçonnerie, dans les milieux humide à l'intérieur (Cave, mur enterré) et pour les sols (Chape et dalle).
 
 Plus elle est hydrolique plus elle est dure.
 
@@ -336,7 +337,7 @@ Volume valable pour tout type de chaux :
 > Note 2: Plus le sable est gros, plus la couche réalisée peit être épaisse. On parle de sable à maçonner (0/6 ou 0/4)
 plus le sable est fin, plus elle sera fine. On parle de sable a enduire
 
-> Note 3: Faire des essais car il peut y avoir de nombreuses variationsLes bons dosages.
+> Note 3: Faire des essais car il peut y avoir de nombreuses variations pour avoir les bons dosages.
 
 > Note 4: Il est très difficile d'introduire les dosages d'eau dans les formulations qui vont définir les différents mortiers. Le taux hygrométrique du sable, sa granulométrie et l'hygrométrie ambiante en modifient les quantites. 
 
@@ -380,9 +381,9 @@ Granulat
  - [ ] Brosse violon
  - [ ] Brosse nylon
 
-### Préparatifs (chaux aérienne) :
+### Préparatifs :
 
-- L'idéal est de préparer l'enduit au minimum 12 h avant la mise en œuvre pour permettre au chanvre d'absorber toute l'eau, dont il est friand.
+- chaux aérienne: L'idéal est de préparer l'enduit au minimum 12 h avant la mise en œuvre pour permettre au chanvre d'absorber toute l'eau, dont il est friand.
 
  - On obtient ainsi une matiêère plus facile à appliquer, plus onctueuse et collante, ou la chaux a pu prendre sa place.
 
