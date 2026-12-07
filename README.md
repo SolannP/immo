@@ -206,24 +206,24 @@ Mortier de chaux :
 La bonne chaux pour le bon support :
 
  - Chaux aérienne
-  - Extérieur (en facade)
-    - 3ème couche de finition
-    - Laits de chaux
-  - Intérieur (milieu sec)
-    - Enduit traditionnels en 3 couche
-    - enduit à pierre vues
-    - rejointement
-    - Laits de chaux
+   - Extérieur (en facade)
+     - 3ème couche de finition
+     - Laits de chaux
+   - Intérieur (milieu sec)
+     - Enduit traditionnels en 3 couche
+     - enduit à pierre vues
+     - rejointement
+     - Laits de chaux
  - Chaux hydrolique
    - Extérieur (façade et construction)
-    - enduits traditionnels en 3 couches
-    - enduit à pierre vue
-    - rejointement
-    - maçonnerie lourde *hourdage et fondations)
-  - Intérieur (en milieu humide)
-    - enduits traditionnels
-    - pierre à vue
-    - rejointement
+     - enduits traditionnels en 3 couches
+     - enduit à pierre vue
+     - rejointement
+     - maçonnerie lourde *hourdage et fondations)
+   - Intérieur (en milieu humide)
+     - enduits traditionnels
+     - pierre à vue
+     - rejointement
 
 #### Chaux hydrolique (NHL)
 
@@ -385,7 +385,7 @@ Granulat
 
 - chaux aérienne: L'idéal est de préparer l'enduit au minimum 12 h avant la mise en œuvre pour permettre au chanvre d'absorber toute l'eau, dont il est friand.
 
- - On obtient ainsi une matiêère plus facile à appliquer, plus onctueuse et collante, ou la chaux a pu prendre sa place.
+ - On obtient ainsi une matière plus facile à appliquer, plus onctueuse et collante, ou la chaux a pu prendre sa place.
 
  - Comme nous avons affaire à de la chaux aérienne, le stockage se fait, comme d'habitude, dans des récipients en plastique, fermés hermétiquement avec des couvercles, une fois le mortier recouvert d'une fine couche d'eau.
 
