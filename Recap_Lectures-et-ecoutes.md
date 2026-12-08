@@ -79,7 +79,28 @@ Cahiers_de_recommandations_Rénovation_énergétique_de_l'habitat_ancien_en_CVL.
 
 Rénover une vielle bâtisse ; mai 2017 ; 9782330077990 ; 
 
+Correction Thermique sur un Mur en Pierre ; https://youtu.be/dNiLrpYD_uk
+
 ------------------------------------------------------------------------------------
+
+Correction Thermique sur un Mur en Pierre 
+
+Difficile de tasser au dessus 
+
+Pas trop tasser sinon pas assez d'air qui est l'isolant 
+
+Attention au brûlure 
+
+Être à deux c'est mieux 
+
++/- 300  10m²
+
+Fixation vis dans mur de pierre avec Toproc
+
+
+------------------------------------------------------------------------------------
+
+
 
 Menuiserie André : bon ratio qualité prix !
 
