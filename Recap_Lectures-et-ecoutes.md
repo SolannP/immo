@@ -79,13 +79,15 @@ Cahiers_de_recommandations_Rénovation_énergétique_de_l'habitat_ancien_en_CVL.
 
 Rénover une vielle bâtisse ; mai 2017 ; 9782330077990 ; 
 
-Correction Thermique sur un Mur en Pierre ; https://youtu.be/dNiLrpYD_uk
+Correction Thermique sur un Mur en Pierre ; https://youtu.be/dNiLrpYD_uk ; Retour d'expérience sur le béton de chanvre https://youtu.be/qRygr6-eWXY
 
 ------------------------------------------------------------------------------------
 
-Correction Thermique sur un Mur en Pierre 
+Correction Thermique sur un Mur en Pierre // Retour d'expérience sur le béton de chanvre
 
 Difficile de tasser au dessus 
+
+Ne pas tasser le dessus avant de recommencer le lendemain 
 
 Pas trop tasser sinon pas assez d'air qui est l'isolant 
 
@@ -97,6 +99,25 @@ Attention au brûlure
 
 Fixation vis dans mur de pierre avec Toproc
 
+Faire les travaux d'un coup (sinon fissure dans le mur) 
+
+Beaucoup de poussière donc se mettre dehors
+ 
+Plusieurs mois pour que ca sèche 
+
+Mettre eau puis liant et attendre 10mn. Enfin chanvre. Il faut éviter les boulettes. 
+
+Deux options : 
+ - ossature contre le mur et vis assez longue (et fillette jusqu'au bout) 
+ - ossature éloigné du mur 
+
+Dimension de l'ossature dans les info techniques 
+
+Gobetis juste avant ! En particulier sur un mur en brique 
+
+Manche longue, casque, lunettes et bien protéger l'intérieur des gants.
+
+Mettre les prise électrique et autre déjà au bon niveau pour la suite.
 
 ------------------------------------------------------------------------------------
 
