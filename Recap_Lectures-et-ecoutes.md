@@ -79,8 +79,7 @@ Cahiers_de_recommandations_Rénovation_énergétique_de_l'habitat_ancien_en_CVL.
 
 Rénover une vielle bâtisse ; mai 2017 ; 9782330077990 ; 
 
-Correction Thermique sur un Mur en Pierre ; https://youtu.be/dNiLrpYD_uk ; Retour d'expérience sur le béton de chanvre https://youtu.be/qRygr6-eWXY
-
+Banchage: Correction Thermique sur un Mur en Pierre ; https://youtu.be/dNiLrpYD_uk ; Retour d'expérience sur le béton de chanvre https://youtu.be/qRygr6-eWXY ; Short sur le banchage ; https://youtube.com/shorts/sSZOVGwNL3U?si=mUD0p1Ue5DyIVAag ; Mettre en œuvre un banchage Chaux chanvre ; https://youtu.be/Y7-8ALsRTVc?si=uoSLIwRBvnm7zi75
 ------------------------------------------------------------------------------------
 
 Correction Thermique sur un Mur en Pierre // Retour d'expérience sur le béton de chanvre
@@ -109,7 +108,10 @@ Mettre eau puis liant et attendre 10mn. Enfin chanvre. Il faut éviter les boule
 
 Deux options : 
  - ossature contre le mur et vis assez longue (et fillette jusqu'au bout) 
- - ossature éloigné du mur 
+ - ossature éloigné du mur / large planche
+ - ossature mise avec 3 bandes Horizontale, le reste en prises. Un était semble indiquer la taille à placer en intégrant la banche. 
+
+Paneau lisse pour que ca soit non adhérents et pas trop eau pour pouvoir faire un remplissage soigné.
 
 Dimension de l'ossature dans les info techniques 
 
