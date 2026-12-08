@@ -532,6 +532,53 @@ Pour les pigments, on ne peut pas dépasser les 3 à 5% du poids de chaux au ris
     - Si inférieure à 2mm d'épaisseur il suffit, dans les 12h qui suivent, d'humidifier la zone et écraser à la truelle ou langue de chat
     - Si c'est plus de 2mm, ce n'est pas du faïencage (superficiel) mais l'adhérence de l'enduit est remis en cause
 
+#### Banchage 
+
+
+Retex issue de : 
+ - Banchage: Correction Thermique sur un Mur en Pierre : https://youtu.be/dNiLrpYD_uk 
+ - Retour d'expérience sur le béton de chanvre : https://youtu.be/qRygr6-eWXY ;
+ - Short sur le banchage : https://youtube.com/shorts/sSZOVGwNL3U?si=mUD0p1Ue5DyIVAag ;
+ - Mettre en œuvre un banchage Chaux chanvre : https://youtu.be/Y7-8ALsRTVc?si=uoSLIwRBvnm7zi75
+ - Ne pas oublier le livre dédiée !
+
+Difficile de tasser tout en haut !
+
+Ne pas tasser le dessus avant de recommencer le lendemain, même en général on évite 
+
+Pas trop tasser sinon pas assez d'air qui est l'isolant 
+
+Attention au brûlure 
+
+Être à deux c'est mieux 
+
++/- 300  10m²
+
+Fixation vis dans mur de pierre avec Toproc
+
+Faire les travaux d'un coup (sinon fissure dans le mur) 
+
+Beaucoup de poussière donc se mettre dehors
+ 
+Plusieurs mois pour que ca sèche 
+
+Mettre eau puis liant et attendre 10mn. Enfin chanvre. Il faut éviter les boulettes. 
+
+Deux options : 
+ - ossature contre le mur et vis assez longue (et fillette jusqu'au bout) 
+ - ossature éloigné du mur / large planche
+ - ossature mise avec 3 bandes Horizontale, le reste en prises. Un était semble indiquer la taille à placer en intégrant la banche. 
+
+Paneau lisse pour que ca soit non adhérents et pas trop eau pour pouvoir faire un remplissage soigné.
+
+Dimension de l'ossature dans les info techniques 
+
+Gobetis juste avant ! En particulier sur un mur en brique 
+
+Manche longue, casque, lunettes et bien protéger l'intérieur des gants.
+
+Mettre les prise électrique et autre déjà au bon niveau pour la suite.
+
 
 ## Plafond 
 
