@@ -156,7 +156,7 @@ Suivi de la lumière via Photo et : https://shademap.app/@48.74663,7.35625,17.46
  - Mi Septembre : il commence à faire frais le soir (on ferme les fenêtres). On est souvent dehors. Énormément de moustique dans le jardin à 18h. On s'assoit souvent dans le petit carré devant la maison
  - octobre à début novembre : les journées de soleil ça semble vraiment top, on serait dedans 
  - début décembre : des qu'on passe sous les 10° c'est vraiment difficile d'imaginer aller à l'extérieur 
-
+ 
 ------------------------------------------------------------------------------------
 
 # Petit pièce 
@@ -821,6 +821,8 @@ Occasion de refaire protection de l'extérieur en Zinc.
 On peut aller un peu plus loin côté mur sud pour protéger l'été du soleil de midi et faire une couleur clair
 
 Et des veluxes ?
+
+possible d'avoir des financements 
 
 
 ------------------------------------------------------------------------------------
