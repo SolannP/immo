@@ -716,6 +716,8 @@ De la colle de qualité et du temps pour bien tracer est vraiment nécessaire ca
 
 Passage de la raclette à joint en diagonale. Utilisation outils en bois style baton glace pour la finition des joints.
 
+
+
 ------------------------------------------------------------------------------------
 
 
@@ -773,6 +775,7 @@ Intégrer le robot nettoyeur à la réflexion
 
 De nombreuses images pinterest 
 
+Il y a les lumières a intégrer lorsqu'on ouvre les placards pour y voir clair qui est vraiment top comme installation 
 
 ------------------------------------------------------------------------------------
 
