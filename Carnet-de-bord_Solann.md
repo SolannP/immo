@@ -304,3 +304,15 @@ On peut retourner sur la petite chambre en bas, on commence par le plafonds et s
 On a avancé sur la petite chambre mais finalement on a ajusté pour se concentrer, lors de la venue de papa, sur les fissures extérieur à boucher + les toilettes (installation).  
 
 La on a fini la crédence de la cuisine.
+
+## Recap 14/12/26 
+
+Les toilettes sont finis ! (carrelage sols, mur, peinture,  luminaire) 
+Il reste le store, retouche de peinture, cache au niveau des côté de la porte. 
+
+Le cofee corner est bien avancé, il reste les étagères avec les bonnes chevilles
+
+La pièce en bas est grandement mise à nue : le murs Nord + Est est dejointé.
+Le plafond est poutre apparente, sans l'isolation avec le foin+argile (on voit les pourtes en beton et brique + hourdis)
+Le contour de la pièce est dégagée, ont voir les hourdis en brique en dessous/bas du mur. 
+il y a une matière inconnue en bas du mur la ou il y a l'humidité. Une sorte de pierre (minéralisation sur le grès) extrêmement difficile à enlever.
