@@ -822,7 +822,9 @@ On peut aller un peu plus loin côté mur sud pour protéger l'été du soleil d
 
 Et des veluxes ?
 
-possible d'avoir des financements 
+possible d'avoir des financements.
+
+On peut penser à l'isolation extérieur des combles ! Ça ne fait pas perdre de surface et on pourrait les aménager !
 
 
 ------------------------------------------------------------------------------------
