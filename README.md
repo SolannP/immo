@@ -157,6 +157,19 @@ Suivi de la lumière via Photo et : https://shademap.app/@48.74663,7.35625,17.46
  - octobre à début novembre : les journées de soleil ça semble vraiment top, on serait dedans 
  - début décembre : des qu'on passe sous les 10° c'est vraiment difficile d'imaginer aller à l'extérieur 
  
+
+------------------------------------------------------------------------------------
+
+# Projet Salle de bain 
+
+Miroir rond doit avoir anti buée
+Éclairage à l'arrière doit être circulaire 
+Dans ce cas fait maison pour la reparabilité 
+Chauffage infrarouge top mais doit être dans l'axe. 
+Petite marche pour s'assoir serait important. 
+Grand carreaux top pour essuyer 
+
+
 ------------------------------------------------------------------------------------
 
 # Petit pièce 
