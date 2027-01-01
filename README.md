@@ -729,6 +729,21 @@ De la colle de qualité et du temps pour bien tracer est vraiment nécessaire ca
 
 Passage de la raclette à joint en diagonale. Utilisation outils en bois style baton glace pour la finition des joints.
 
+plan travail mettre le budget car celui qui dégusté le plus.
+
+
+Meuble profond et large vraiment bien,  par exemple couverts 
+Mais aussi poelle et casserole en deux rangé (donc profond) et avec tirroire à l'anglaise pour les couvercles.
+
+Fonctionnelle est important (lave vaisselle proche de l'évier)
+
+Placards celliers bien. 
+
+Placard bas qui se tire mieux que tirroire car pas besoin de fouillé : on voit tout
+
+Donne sur le jardin bien.
+
+
 
 
 ------------------------------------------------------------------------------------
