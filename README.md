@@ -701,6 +701,8 @@ Attnetion au pefcage de dalle : https://decoethabitat.fr/comment-percer-une-dall
 
 Miroir rond, lumière et chaufage tout séparé = modulaire (séparé) donc plus facile à changer/entretenir. 
 
+Éviter le béton cirée car tâche facile.
+
 ------------------------------------------------------------------------------------
 # Projet Cuisine
 
